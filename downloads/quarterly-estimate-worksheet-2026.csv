@@ -1,0 +1,10 @@
+Line,Item,Amount,How to fill it in
+1,Gross income so far this year (all 1099s + cash + tips),0,Total of every deposit/payout from your gig or business
+2,Business miles x IRS rate (from mileage log),0,72.5c/mi Jan-Jun 2026; 76c/mi Jul-Dec 2026
+3,Other business expenses (phone % + supplies + fees),0,Keep receipts
+4,Net profit,=C2-C3-C4,Line 1 minus lines 2 and 3
+5,Set-aside rate (rule of thumb only),0.30,25-30% is a common rule of thumb; not a tax calculation
+6,Suggested amount set aside so far,=C5*C6,Move this to a separate savings account
+7,Federal payments already made (Form 1040-ES),0,Due Apr 15 / Jun 15 / Sep 15 2026 / Jan 15 2027
+8,California payments already made (Form 540-ES),0,CA schedule is 30% / 40% / 0% / 30% of the year's estimate
+9,Gap to cover,=C7-C8-C9,Confirm with Form 1040-ES and 540-ES worksheets or a tax pro

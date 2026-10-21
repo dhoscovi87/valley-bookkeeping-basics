@@ -1,0 +1,5 @@
+Date,Start location,Destination / purpose,Odometer start,Odometer end,Business miles,Rate ($/mile),Deduction ($),Platform / client,Notes
+2026-01-05,Home (Tracy),Online -> first pickup -> last dropoff -> home,10000,10085,=E2-D2,0.725,=F2*G2,DoorDash,Example row: rate 0.725 for Jan 1-Jun 30 2026
+2026-07-06,Home (Tracy),Client visit Stockton,12000,12046,=E3-D3,0.76,=F3*G3,Client A,Example row: rate 0.76 for Jul 1-Dec 31 2026
+,,,,,,,,,
+TOTAL,,,,,=SUM(F2:F4),,=SUM(H2:H4),,Rates: IRS standard mileage rates https://www.irs.gov/tax-professionals/standard-mileage-rates
