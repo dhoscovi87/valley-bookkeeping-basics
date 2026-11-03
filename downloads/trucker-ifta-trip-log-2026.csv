@@ -1,0 +1,3 @@
+Date,Unit / truck #,Trip / load #,"Origin (city, state)","Destination (city, state)",Route (highways),State / province,Odometer start,Odometer end,Miles in this state,Notes
+2026-10-05,T1,Load 1042,"Tracy, CA","Reno, NV","I-205, I-5, I-80",CA,250000,250170,=I2-H2,Example row: one line per state crossed
+2026-10-05,T1,Load 1042,"Tracy, CA","Reno, NV",I-80,NV,250170,250184,=I3-H3,Example row
