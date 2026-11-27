@@ -1,0 +1,13 @@
+Item,Counts as farming?,2025 amount,2026 amount,Source
+Schedule F gross farm income,Yes,,,"Schedule F (Form 1040), line 9"
+Farm rental income,Yes,,,"Form 4835, line 7"
+"Your share of farm income from a partnership, S corp, estate or trust",Yes,,,Schedule K-1
+"Gains from selling draft, breeding, dairy or sporting livestock",Yes,,,Form 4797
+Crop shares for use of your land (if not already above),Yes,,,Schedule F / Form 4835
+"Wages (including farm-employee wages, which do NOT count as farming)",No,,,W-2
+"Non-farm business gross income (e.g. trucking, gig work)",No,,,Schedule C gross income
+Interest and dividends,No,,,1099-INT / 1099-DIV
+Capital gains and other gains (not losses),No,,,Schedule D / Form 4797
+"Rents, pensions, other taxable income",No,,,Various
+"Spouse's gross income, if filing jointly",No,,,Add all of it
+Farming share = farming total / all gross income; qualifies if 66.67% or more in 2025 OR 2026,,,,IRS Pub. 505; FTB 540-ES
